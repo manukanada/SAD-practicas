@@ -53,8 +53,7 @@ listening on wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
 ```
 
 En dos líneas: ¿qué se ve por la calle y qué NO se ve?
->Por la calle se ve que los paquetes utilizan UDP para comunicarse y su tamaño en bytes, 
->y no se ve su contenido, ni la IP interna del comercial ya que viajan de manera cifrada por la VPN.
+>Por la calle se ven los paquetes UDP que viajan, con su tamaño, en el puerto 51820 entre la >IP del comercial y la del cortafuegos. No se ve la petición HTTP, la IP privada interna de >destino (172.16.10.20), ni el puerto de servicio (8080).
 
 ## Bloque C · Para la defensa (C4)
 
