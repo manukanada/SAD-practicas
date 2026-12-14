@@ -20,10 +20,10 @@ De más grave a menos (se ordenan moviendo filas enteras). La nota, con punto; l
 
 | ID | Máquina | Qué pasa | CVSS | Gravedad |
 |---|---|---|:-:|---|
-| H1 | 10.80.1.10 | 👀 Nginx dice su versión en la cabecera Server (nginx/1.26.3): el atacante sabe qué fallos buscar | 5.3 | Media |
-| H2 | 10.80.1.10| La carpeta /copias/ la cual contiene información de los alumnos está visible | | |
-| H3 | 10.80.1.10| El usuario profesor que se utiliza para acceder a web mediante SSH tiene una contraseña insegura | | |
-| H4 | 10.80.1.20 | El servicio que trabaja en el puerto 6390 no necesita contraseña para acceder a su información | | |
+| H1 | 10.80.1.10| El usuario profesor que se utiliza para acceder a web mediante SSH tiene una contraseña insegura | 9.1 | Critical |
+| H2 | 10.80.1.10| La carpeta /copias/ la cual contiene información de los alumnos está visible | 7.5 | High |
+| H3 | 10.80.1.20 | El servicio que trabaja en el puerto 6390 no necesita contraseña para acceder a su información | 6.5 | media |
+| H4 | 10.80.1.10 | 👀 Nginx dice su versión en la cabecera Server (nginx/1.26.3): el atacante sabe qué fallos buscar | 5.3 | Media |
 
 ## Recomendaciones
 
